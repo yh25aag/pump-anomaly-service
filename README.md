@@ -33,7 +33,7 @@ Python 3.10 or later
 pip
 Clone the repository
 bash
-git clone <YOUR_GITHUB_REPOSITORY_URL>
+git clone https://github.com/yh25aag/pump-anomaly-service.git
 cd pump-anomaly-service
 
 Create a virtual environment
