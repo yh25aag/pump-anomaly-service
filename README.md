@@ -10,8 +10,8 @@ FastAPI – REST API framework
 Pydantic – request validation
 Uvicorn – ASGI server
 Pytest – automated testing
-2. Project Structure
-text
+2. Project Structure text
+
 pump-anomaly-service/
 ├── app/
 │   ├── __init__.py
@@ -27,14 +27,12 @@ pump-anomaly-service/
 ├── AI_USAGE.md
 └── .gitignore
 
-3. Setup and Installation
-Prerequisites
-Python 3.10 or later
-pip
-Clone the repository
+4. Setup and Installation Prerequisites Python 3.10 or later pip Clone the repository
+
 bash
 git clone https://github.com/yh25aag/pump-anomaly-service.git
 cd pump-anomaly-service
+
 
 Create a virtual environment
 
